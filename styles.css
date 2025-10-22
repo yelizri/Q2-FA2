@@ -1,0 +1,102 @@
+#top {
+    width: 70%;
+    margin: auto;
+    background-color: rgb(166, 199, 225);
+    color: rgb(26, 4, 77);
+    text-align: center;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+header {
+    background-color: rgb(50, 28, 146);
+    text-align: center;
+    color: rgb(235, 232, 238);
+    padding-top: 10px;
+}
+
+nav {
+    background-color: rgb(162, 108, 139);
+    overflow: hidden;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-style: bold;
+}
+
+ul li {
+    float: left;
+    font-size: bold;
+    text-align: center;
+    width: 100px;
+    transition: width 2s;
+    {transition-timing-function: ease-out;}
+}
+
+ul li a {
+    display: block;
+    color: rgb(222, 222, 239);
+    text-align: center;
+    padding: 10px 10px;
+}
+
+ul li :hover {
+    background-color: rgb(238, 232, 236);
+    color: rgb(46, 76, 124);
+    width: 300px;
+}
+
+ul li :visited {
+    color: rgb(198, 151, 229);
+}
+
+ul li :active {
+    background-color: rgb(186, 214, 246);
+    color: rgb(50, 28, 146);
+}
+
+ul li :focus {
+    background-color: rgb(50, 28, 146);
+    color: rgb(186, 214, 146);
+}
+
+main {
+    background-color: rgb(186, 214, 246);
+}
+
+#paris :first-child {
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.9);
+    background-color: rgb(26, 4, 77);
+}
+
+#kyoto :first-child {
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.9);
+    background-color: rgb(26, 4, 77);
+}
+
+#batanes :first-child {
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.9);
+    background-color: rgb(26, 4, 77);
+}
+
+#kyoto p:first-of-type {
+    border: 2px dotted rgb(50, 28, 146);
+}
+
+#batanes p:last-of-type {
+    border: 2px dashed rgb(50, 28, 146);
+}
+
+footer {
+    background-color: rgb(50, 28, 146);
+    text-align: center;
+    color: rgb(235, 232, 238);
+    padding: 10px;
+}
